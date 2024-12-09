@@ -4,7 +4,7 @@ Welcome to the pawSpot wiki!
 
 ## Database Schema Design
 
-![database design](/images/dbSchema.png)
+![database design](https://github.com/lainey1/pawSpot/blob/main/images/dbSchema.png)
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
